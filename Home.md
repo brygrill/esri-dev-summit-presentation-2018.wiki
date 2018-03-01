@@ -18,6 +18,11 @@
   - Medium article
   - TLDR: write in ES6 and expose as AMD
 - Build Pipeline
+  - WAB app in repo, could be improved...
+  - Browsersync for dev server and hot reload
+  - Browsersync watches `app` directory
+  - Webpack task watches `src` directory
+  - Tasks to shuttle relevant Widget files into `app`
 - Using React in WAB
 - Webpack
 - Widget.js
