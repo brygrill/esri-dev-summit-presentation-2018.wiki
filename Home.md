@@ -3,9 +3,20 @@
 - Intro
   - Background  
   - Need/use case
+    - leverage React across org
+    - unify development of two types of apps - widgets and traditional web apps
     - building complex widgets
-    - standardize developer env
-- Credit/Thanks
+    - standardize developer env, libraries, tooling
+    - cleaner, easier to manage codebase
+    - high quality applications
+- Is it possible
+  - Can we use React? Yes - Esri example
+  - Can we write ES6? Yes - React BS config
+- JS Modules
+  - Its possible, but why do complicated?
+  - Show different module types with examples
+  - Medium article
+  - TLDR: write in ES6 and expose as AMD
 - Build Pipeline
 - Using React in WAB
 - Webpack
